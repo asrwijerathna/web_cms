@@ -1,0 +1,26 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.sln
+
+# Log Files
+error_log
+*.log
+
+# Uploaded Files
+/assets/uploads/*
+!/assets/uploads/index.html
+!/assets/uploads/.gitkeep
+
+# Sensitive Database Configurations
+/includes/db.php
+
+# SQL Dumps
+*.sql
+!init.sql
